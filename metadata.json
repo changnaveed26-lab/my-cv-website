@@ -1,0 +1,6 @@
+{
+  "name": "KB Editz",
+  "description": "Animate images into video using the state-of-the-art Veo 3.1 Fast video generation model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
